@@ -27,6 +27,4 @@ Setup:
 
 Notes:
 - The backend uses an sqlite DB file (backend/data.db) for persistence.
-- This repository is ready to be pushed to GitHub under /backend and /frontend folders.
-- Add an unlisted Loom/YouTube demo and update README with the video link.
-
+Link of the Video  https://youtu.be/zHva8_5KwZ8
